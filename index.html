@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Redirecting to secure checkout…</title>
+<meta name="robots" content="noindex">
+<script>
+// Old Stripe custom-domain links (donate.semiticjew.org/b/CODE) now live at buy.stripe.com/CODE.
+(function () {
+  var m = location.pathname.match(/^\/b\/([A-Za-z0-9]+)\/?$/);
+  var dest = m ? "https://buy.stripe.com/" + m[1] + location.search : "https://semiticjew.org/donate.html";
+  location.replace(dest);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://semiticjew.org/donate.html"></noscript>
+</head><body><p>Redirecting… If nothing happens, <a href="https://semiticjew.org/donate.html">continue here</a>.</p></body></html>
